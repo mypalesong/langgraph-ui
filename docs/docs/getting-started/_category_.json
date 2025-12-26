@@ -1,0 +1,8 @@
+{
+  "label": "시작하기",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "LangGraph 트레이싱을 시작하기 위한 가이드입니다."
+  }
+}

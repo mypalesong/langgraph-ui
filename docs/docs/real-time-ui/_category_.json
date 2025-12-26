@@ -1,0 +1,8 @@
+{
+  "label": "실시간 Web UI",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "React로 LangGraph 에이전트 실행을 실시간으로 시각화하는 방법입니다."
+  }
+}
