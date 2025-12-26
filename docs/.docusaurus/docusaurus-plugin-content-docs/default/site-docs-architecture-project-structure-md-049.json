@@ -1,0 +1,27 @@
+{
+  "id": "architecture/project-structure",
+  "title": "프로젝트 구조",
+  "description": "LangGraph 트레이싱 프로젝트의 권장 디렉토리 구조입니다.",
+  "source": "@site/docs/architecture/project-structure.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/project-structure",
+  "permalink": "/langgraph-ui/en/docs/architecture/project-structure",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/langgraph-ui/tree/guide/docs/docs/architecture/project-structure.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "아키텍처 개요",
+    "permalink": "/langgraph-ui/en/docs/architecture/overview"
+  },
+  "next": {
+    "title": "예제",
+    "permalink": "/langgraph-ui/en/docs/category/예제"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "tracing/astream-events",
+  "title": "astream_events 상세",
+  "description": "LangGraph의 astream_events API를 활용한 세밀한 이벤트 스트리밍 방법입니다.",
+  "source": "@site/docs/tracing/astream-events.md",
+  "sourceDirName": "tracing",
+  "slug": "/tracing/astream-events",
+  "permalink": "/langgraph-ui/en/docs/tracing/astream-events",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/langgraph-ui/tree/guide/docs/docs/tracing/astream-events.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Callback Handler 상세",
+    "permalink": "/langgraph-ui/en/docs/tracing/callback-handler"
+  },
+  "next": {
+    "title": "LangSmith 연동",
+    "permalink": "/langgraph-ui/en/docs/tracing/langsmith"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "real-time-ui/sse",
+  "title": "SSE (Server-Sent Events) 구현",
+  "description": "Server-Sent Events를 사용한 단방향 실시간 스트리밍 구현입니다.",
+  "source": "@site/docs/real-time-ui/sse.md",
+  "sourceDirName": "real-time-ui",
+  "slug": "/real-time-ui/sse",
+  "permalink": "/langgraph-ui/en/docs/real-time-ui/sse",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/langgraph-ui/tree/guide/docs/docs/real-time-ui/sse.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "WebSocket 구현",
+    "permalink": "/langgraph-ui/en/docs/real-time-ui/websocket"
+  },
+  "next": {
+    "title": "React 컴포넌트",
+    "permalink": "/langgraph-ui/en/docs/real-time-ui/react-components"
+  }
+}

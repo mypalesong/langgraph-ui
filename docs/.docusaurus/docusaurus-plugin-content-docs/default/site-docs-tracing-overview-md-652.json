@@ -1,0 +1,27 @@
+{
+  "id": "tracing/overview",
+  "title": "트레이싱 개요",
+  "description": "LangGraph 에이전트의 실행 과정을 추적하는 다양한 방법을 비교합니다.",
+  "source": "@site/docs/tracing/overview.md",
+  "sourceDirName": "tracing",
+  "slug": "/tracing/overview",
+  "permalink": "/langgraph-ui/en/docs/tracing/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/langgraph-ui/tree/guide/docs/docs/tracing/overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "트레이싱 방법",
+    "permalink": "/langgraph-ui/en/docs/category/트레이싱-방법"
+  },
+  "next": {
+    "title": "Callback Handler 상세",
+    "permalink": "/langgraph-ui/en/docs/tracing/callback-handler"
+  }
+}

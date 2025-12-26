@@ -1,0 +1,27 @@
+{
+  "id": "real-time-ui/overview",
+  "title": "실시간 Web UI 개요",
+  "description": "LangGraph 에이전트의 실행 과정을 Web UI에서 실시간으로 시각화하는 방법입니다.",
+  "source": "@site/docs/real-time-ui/overview.md",
+  "sourceDirName": "real-time-ui",
+  "slug": "/real-time-ui/overview",
+  "permalink": "/langgraph-ui/en/docs/real-time-ui/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/langgraph-ui/tree/guide/docs/docs/real-time-ui/overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "실시간 Web UI",
+    "permalink": "/langgraph-ui/en/docs/category/실시간-web-ui"
+  },
+  "next": {
+    "title": "WebSocket 구현",
+    "permalink": "/langgraph-ui/en/docs/real-time-ui/websocket"
+  }
+}

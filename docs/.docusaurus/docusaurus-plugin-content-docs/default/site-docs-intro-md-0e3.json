@@ -1,0 +1,23 @@
+{
+  "id": "intro",
+  "title": "LangGraph Agent Tracing Guide",
+  "description": "LangGraph 에이전트의 동작 과정을 실시간으로 트레이싱하고, Web UI를 통해 진행 상황을 시각화하는 방법을 안내합니다.",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/langgraph-ui/en/docs/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/langgraph-ui/tree/guide/docs/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "시작하기",
+    "permalink": "/langgraph-ui/en/docs/category/시작하기"
+  }
+}

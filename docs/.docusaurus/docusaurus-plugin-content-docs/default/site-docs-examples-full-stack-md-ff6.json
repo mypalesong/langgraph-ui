@@ -1,0 +1,23 @@
+{
+  "id": "examples/full-stack",
+  "title": "전체 구현 예제",
+  "description": "LangGraph 에이전트 트레이싱과 실시간 Web UI의 완전한 구현 예제입니다.",
+  "source": "@site/docs/examples/full-stack.md",
+  "sourceDirName": "examples",
+  "slug": "/examples/full-stack",
+  "permalink": "/langgraph-ui/en/docs/examples/full-stack",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/langgraph-ui/tree/guide/docs/docs/examples/full-stack.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "예제",
+    "permalink": "/langgraph-ui/en/docs/category/예제"
+  }
+}

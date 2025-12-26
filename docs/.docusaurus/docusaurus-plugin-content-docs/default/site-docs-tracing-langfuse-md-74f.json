@@ -1,0 +1,27 @@
+{
+  "id": "tracing/langfuse",
+  "title": "Langfuse 연동",
+  "description": "오픈소스 LLM 관찰 플랫폼인 Langfuse를 사용한 트레이싱입니다.",
+  "source": "@site/docs/tracing/langfuse.md",
+  "sourceDirName": "tracing",
+  "slug": "/tracing/langfuse",
+  "permalink": "/langgraph-ui/en/docs/tracing/langfuse",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/langgraph-ui/tree/guide/docs/docs/tracing/langfuse.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "LangSmith 연동",
+    "permalink": "/langgraph-ui/en/docs/tracing/langsmith"
+  },
+  "next": {
+    "title": "실시간 Web UI",
+    "permalink": "/langgraph-ui/en/docs/category/실시간-web-ui"
+  }
+}

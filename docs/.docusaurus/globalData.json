@@ -1,0 +1,128 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/langgraph-ui/en/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/langgraph-ui/en/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "architecture/overview",
+              "path": "/langgraph-ui/en/docs/architecture/overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "architecture/project-structure",
+              "path": "/langgraph-ui/en/docs/architecture/project-structure",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "examples/full-stack",
+              "path": "/langgraph-ui/en/docs/examples/full-stack",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/installation",
+              "path": "/langgraph-ui/en/docs/getting-started/installation",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "getting-started/quick-start",
+              "path": "/langgraph-ui/en/docs/getting-started/quick-start",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/langgraph-ui/en/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "real-time-ui/overview",
+              "path": "/langgraph-ui/en/docs/real-time-ui/overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "real-time-ui/react-components",
+              "path": "/langgraph-ui/en/docs/real-time-ui/react-components",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "real-time-ui/sse",
+              "path": "/langgraph-ui/en/docs/real-time-ui/sse",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "real-time-ui/websocket",
+              "path": "/langgraph-ui/en/docs/real-time-ui/websocket",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tracing/astream-events",
+              "path": "/langgraph-ui/en/docs/tracing/astream-events",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tracing/callback-handler",
+              "path": "/langgraph-ui/en/docs/tracing/callback-handler",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tracing/langfuse",
+              "path": "/langgraph-ui/en/docs/tracing/langfuse",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tracing/langsmith",
+              "path": "/langgraph-ui/en/docs/tracing/langsmith",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "tracing/overview",
+              "path": "/langgraph-ui/en/docs/tracing/overview",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/시작하기",
+              "path": "/langgraph-ui/en/docs/category/시작하기",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/트레이싱-방법",
+              "path": "/langgraph-ui/en/docs/category/트레이싱-방법",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/실시간-web-ui",
+              "path": "/langgraph-ui/en/docs/category/실시간-web-ui",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/아키텍처",
+              "path": "/langgraph-ui/en/docs/category/아키텍처",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/예제",
+              "path": "/langgraph-ui/en/docs/category/예제",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/langgraph-ui/en/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

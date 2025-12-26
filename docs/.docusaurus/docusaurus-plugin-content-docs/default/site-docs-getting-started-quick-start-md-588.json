@@ -1,0 +1,27 @@
+{
+  "id": "getting-started/quick-start",
+  "title": "빠른 시작",
+  "description": "5분 안에 LangGraph 에이전트 트레이싱을 시작해봅시다.",
+  "source": "@site/docs/getting-started/quick-start.md",
+  "sourceDirName": "getting-started",
+  "slug": "/getting-started/quick-start",
+  "permalink": "/langgraph-ui/en/docs/getting-started/quick-start",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/langgraph-ui/tree/guide/docs/docs/getting-started/quick-start.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "시작하기",
+    "permalink": "/langgraph-ui/en/docs/category/시작하기"
+  },
+  "next": {
+    "title": "설치 및 설정",
+    "permalink": "/langgraph-ui/en/docs/getting-started/installation"
+  }
+}

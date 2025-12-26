@@ -1,0 +1,27 @@
+{
+  "id": "tracing/langsmith",
+  "title": "LangSmith 연동",
+  "description": "LangChain 공식 관찰 플랫폼인 LangSmith를 사용한 프로덕션 레벨 트레이싱입니다.",
+  "source": "@site/docs/tracing/langsmith.md",
+  "sourceDirName": "tracing",
+  "slug": "/tracing/langsmith",
+  "permalink": "/langgraph-ui/en/docs/tracing/langsmith",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/langgraph-ui/tree/guide/docs/docs/tracing/langsmith.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "astream_events 상세",
+    "permalink": "/langgraph-ui/en/docs/tracing/astream-events"
+  },
+  "next": {
+    "title": "Langfuse 연동",
+    "permalink": "/langgraph-ui/en/docs/tracing/langfuse"
+  }
+}

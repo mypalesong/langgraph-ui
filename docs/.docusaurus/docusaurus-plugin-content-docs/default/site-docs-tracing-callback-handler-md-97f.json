@@ -1,0 +1,27 @@
+{
+  "id": "tracing/callback-handler",
+  "title": "Callback Handler 상세",
+  "description": "LangChain의 콜백 시스템을 활용한 커스텀 트레이싱 핸들러 구현 방법입니다.",
+  "source": "@site/docs/tracing/callback-handler.md",
+  "sourceDirName": "tracing",
+  "slug": "/tracing/callback-handler",
+  "permalink": "/langgraph-ui/en/docs/tracing/callback-handler",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/langgraph-ui/tree/guide/docs/docs/tracing/callback-handler.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "트레이싱 개요",
+    "permalink": "/langgraph-ui/en/docs/tracing/overview"
+  },
+  "next": {
+    "title": "astream_events 상세",
+    "permalink": "/langgraph-ui/en/docs/tracing/astream-events"
+  }
+}

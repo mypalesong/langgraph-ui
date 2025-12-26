@@ -1,0 +1,27 @@
+{
+  "id": "architecture/overview",
+  "title": "아키텍처 개요",
+  "description": "LangGraph 에이전트 트레이싱 및 실시간 Web UI 시스템의 전체 아키텍처입니다.",
+  "source": "@site/docs/architecture/overview.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/overview",
+  "permalink": "/langgraph-ui/en/docs/architecture/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/mypalesong/langgraph-ui/tree/guide/docs/docs/architecture/overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "아키텍처",
+    "permalink": "/langgraph-ui/en/docs/category/아키텍처"
+  },
+  "next": {
+    "title": "프로젝트 구조",
+    "permalink": "/langgraph-ui/en/docs/architecture/project-structure"
+  }
+}
